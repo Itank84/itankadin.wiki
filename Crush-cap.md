@@ -4,7 +4,6 @@ Crush cap:<br />
 `miss + dodge + parry + block (incl. Holy Shield) + (4 * 0.06 %) >= 102.4 %.`
 
 **Why 102.4 %?**<br />
-Misconceptions of the required avoidance for crush cap.<br />
 In circumstances facing mobs of equal level to yourself you would need 100 % avoidance. However, only mobs 3 levels higher than yourself is capable of dealing a crushing blow. A mob that is three levels higher than yourself will lower the effectiveness of each avoidance stat by 0.6 %.<br />
 You have four ways of avoiding an attack because you can **dodge**, **parry** or **block** the attack or the attacker can **miss** you.
 Factoring in the level difference: `0.6 % * 4 = 2.4 %`<br />
