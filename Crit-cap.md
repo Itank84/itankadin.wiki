@@ -1,4 +1,3 @@
-# Crit cap
 Crit cap is the state when monsters cannot land any critical blows on you, unless stated otherwise, even when you are otherwise incapacitated such as stunned/knocked down, unable to dodge/parry/block by not facing the target.
 
 For each level the monster has above you the crit cap is increased by 0.2%. The percentage stays the same regardless of level, but the required rating will increase the higher level you are. Crit cap can be reached with either Defense, Resilience or a mix of those two. Tankadin calculates this for you and shows the result in %.
