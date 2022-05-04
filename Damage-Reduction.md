@@ -1,13 +1,13 @@
 #### General
 [Damage reduction](https://wowpedia.fandom.com/wiki/Damage_reduction) in its purest form is based on armor.
 
-A simplfied damage reductionequation can be viewed as: `DR% = Armor / (Armor + (467.5 * AttackerLevel - 22167.5))` While this can be further simplified once we know our attackers level. We know that raid bosses are 3 level higher than us, so in TBC a raid boss will be level 73 and 83 in WotLK.
+A simplfied damage reductionequation can be viewed as: `DR% = (Armor / (Armor + (467.5 * AttackerLevel - 22167.5))) * 100` While this can be further simplified once we know our attackers level. We know that raid bosses are 3 level higher than us, so in TBC a raid boss will be level 73 and 83 in WotLK.
 
 Damage reduction WotLK:<br />
-`DR% = Armor / Armor + 16635`
+`DR% = (Armor / (Armor + 16635)) * 100`
 
 Damage reduction TBC:<br />
-`DR% = Armor / Armor + 11960`
+`DR% = (Armor / (Armor + 11960)) * 100`
 
 These equations calculates damage reduction from armor only. Damage reduction can also come from other sources like Shield Block Value, buffs, talents and self applied or external cooldowns.
 
@@ -31,7 +31,7 @@ Cooldowns such as<br />
 [Pain Suppression](https://tbc.wowhead.com/spell=33206/pain-suppression) reduces damage taken by 40 % for 8 seconds.
 
 #### Caps
-Damage reduction from armor caps out at 75%, but the additional damage reduction is added after the cap. If you cap. For simplicity sake I’ll ignore the cap in this formula and then it will look like ```DR% = (Armor / Armor + 16635)*(1.03*1.03*1.03*1.06)``` which again can be simplified to ```DR% = (Armor / Armor + 16635)* 1.15829062```
+Damage reduction from armor caps out at 75%, but the additional damage reduction is added after the cap. If you cap. For simplicity sake I’ll ignore the cap in this formula and then it will look like ```DR% = ((Armor / Armor + 16635) * 100) * (1.03 * 1.03 * 1.03 * 1.06)``` which again can be simplified to ```DR% = ((Armor / (Armor + 16635) * 115.829062```
 
 #### Spreadsheet calculators
 For a thorough calculator I have made an [EHP & DR sheet](https://docs.google.com/spreadsheets/d/1w6Zlc6j4vbpgv8fldIM_47QPZk-sly2OeBVSj1Zgnhg/edit?usp=sharing) for WotLK. This sheet is adapted from JayJay's TBC [armor sheet](https://docs.google.com/spreadsheets/d/1fZDkcdOfR4o0VfZdp5wZFPaKd8DtEE-gqJKyQQUmliU/edit?usp=sharing).
