@@ -12,7 +12,7 @@ The equation to calculate (magical) EHP is identical, but the damage reduction i
 
 However, this is before adding in damage reducing talents. We gain 6 % from Improved Righteous Fury. Damage reducing factors are multiplicative.
 
-This looks like `EHP = HP / (1-(DR% * DR talents))` which in TBC would be `EHP = HP / DR % * 6 %` from Improved Righteous Fury.<br />
+This looks like `EHP = HP / (1-(DR% * DR talents))` which in TBC would be 6 % from Improved Righteous Fury.<br />
 At 20000 HP with 365 resistance you will in effect have `20000 / 1/(1-0.6875) = 64000 EHP` before damage reducing talents.<br />
 
 Adding in 6 % to the damage reduction will look like:<br />
