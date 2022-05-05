@@ -7,4 +7,4 @@ Among the theorycrafting you can read about
 
 For other documentation you can visit [audio files](https://github.com/Itank84/tankadin/wiki/Audio-files).
 
-You can read about the [history behind](https://github.com/Itank84/tankadin/wiki/Introduction) Tankadin, about the [author](https://github.com/Itank84/tankadin/wiki/Author) 
+You can read about the [history](https://github.com/Itank84/tankadin/wiki/Introduction) behind Tankadin, about the [author](https://github.com/Itank84/tankadin/wiki/Author) 
