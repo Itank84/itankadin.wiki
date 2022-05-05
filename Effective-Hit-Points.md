@@ -14,10 +14,9 @@ If you wish to know how Resistance works you can visit [Royalgiraffe's GitHub](h
 The equation to calculate (magical) EHP is identical, but the damage reduction is magical damage reduction:<br />
 `EHP = HP / (1 - DR%)`
 
-This looks like `EHP = HP / (1-(DR % * DR talents))`. DR talents is 6 % from Improved Righteous Fury in TBC.<br />
-Use Royalgiraffe's [Resistance Calculator](https://royalgiraffe.github.io/legacy-sim/#/) to see your damage reduction.<br />
-With 365 resistance you will have 68.75% damage reduction on average.
+We can also take damage reducing talents into the equation `EHP = HP / (1-(DR % * DR talents))`.<br />
+Damage reducing talents in TBC is Improved Righteous Fury with 6 %.<br />
 
-With 16000 HP you are looking at `16000 / 1/(1-0.6875) = 51200 EHP` before damage reducing talents and `16000 / 1/(1-0.6875*1.06) = 58986 EHP` with damage reducing talents.
+I use Royalgiraffe's [Resistance Calculator](https://royalgiraffe.github.io/legacy-sim/#/) to see the damage reduction for magical hits. With 365 resistance you will have 68.75% damage reduction on average. With 16000 HP you are looking at `16000 / 1/(1-0.6875) = 51200 EHP` before damage reducing talents and `16000 / 1/(1-0.6875*1.06) = 58986 EHP` with damage reducing talents.
 
-MEHP is not consistent because magical hits are not. Each magical hit _may_ deal 75% or 100% damage even if the average is much lower.
+However, MEHP is not consistent because magical hits are not. Each magical hit _may_ deal 75% or 100% damage even if the average is much lower.
