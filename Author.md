@@ -1,0 +1,5 @@
+I've been playing tank as my main class since original WotLK. I first tried tanking in 2006 during WoW Vanilla as a Protection Warrior, but in TBC I switched to Mage and then Warlock. In WotLK I started playing Death Knight tank and I have mained as tank since ICC. I took an extended break during Cataclysm, came back for Mist of Pandaria, took another extended break during Warlords of Draenor, came back for Legion and Battle for Azeroth, took a break from retail in Shadowlands to focus on the classic adventure. I have played every tank class, but I always come back to my Protection Paladin throughout WoW's lifespan as it simply is my favorite class.
+
+In Classic I played Rogue, and when TBCC was announced I was never in doubt that I will play a Blood Elf Protection Paladin and I will contiune to play Protection Paladin until I quit. I'm in the guild called Nam on Firemaw a Classic World of Warcraft realm on EU.
+
+I'm part of the Light Club discord staff. It's objectively where the latest theorycrafting and discussion of TBC and WotLK Paladin takes place. Visit us at https://discord.gg/lightclubtbc
