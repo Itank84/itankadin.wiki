@@ -6,7 +6,7 @@ He frequently casts an ability called Shear. Shear cannot miss. It can be dodged
 `Dodge + Parry + Block (incl. Holy Shield) + (3 * 0.06) >= 101.8 %`
 
 **Why 101.8 %?**<br />
-In the circumstance of facing a mob of equal level as yourself you would need 100 % avoidance. However, since Illidan is three levels higher than yourself he will lower the effectiveness of each avoidance stat by 0.6 %. Therefore you must factor in an additional 0.6 % to each avoidance stat. You have three ways of avoiding Shear because it cannot miss, you can only **dodge**, **parry** or **block** the attack.
+When of facing a mob of equal level as yourself you would need 100 % avoidance. However, since Illidan is three levels higher than yourself he will lower the effectiveness of each avoidance stat by 0.6 %. Therefore you must factor in an additional 0.6 % to each avoidance stat. You have three ways of avoiding Shear because it cannot miss, you can only **dodge**, **parry** or **block** the attack.
 
 Normally the equation for level difference between you and a monster three levels higher looks like:<br />
 Factoring in the level difference: `0.6 % * 4 = 2.4 %`<br />
