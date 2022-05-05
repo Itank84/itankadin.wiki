@@ -1,10 +1,10 @@
-# Welcome to the Tankadin wiki!
+# Welcome to the [Tankadin Weakaura](https://wago.io/tankadin) documentation!
 
-#### Introduction
-This project started out when I edited a Weakaura for personal use. Not long after I made my own version. The aim of my project was and still is to ensure that [Tankadin](https://wago.io/tankadin) provides accurate information. Tankadin is an ever-evolving project and it has come a long way since I first started working on it. Tankadin aims to be the most up to date and accurate Tankadin Weakaura available.
+This GitHub Wiki is created to show full transparency and the theorycrafting of the decisions that happens behind scenes. At one point it became too much information to have on Tankadin's wago website. Therefore the theorycrafting is moved here.<br />
+Among the theorycrafting you can read about 
+* [Crit cap](https://github.com/Itank84/tankadin/wiki/Crit-cap), [Crush cap](https://github.com/Itank84/tankadin/wiki/Crush-cap) & [Shear cap](https://github.com/Itank84/tankadin/wiki/Shear).
+* [Damage reduction](https://github.com/Itank84/tankadin/wiki/Damage-Reduction) &  [Effective Hit Points](https://github.com/Itank84/tankadin/wiki/Effective-Hit-Points)
 
-#### Author
-Made by Itank on Firemaw EU. You may find me on Light Club discord, where the latest theorycrafting and discussion of TBC and WotLK Paladin takes place. Visit us at https://discord.gg/lightclubtbc
+For other documentation you can visit [audio files](https://github.com/Itank84/tankadin/wiki/Audio-files).
 
-#### Audio files
-This weakaura has audio cues to warn users about missing buffs. These custom sound files are made using [Voicemaker](https://voicemaker.in/).
+You can read about the [history behind](https://github.com/Itank84/tankadin/wiki/Introduction) Tankadin, about the [author](https://github.com/Itank84/tankadin/wiki/Author) 
