@@ -3,7 +3,7 @@ Illidan Stormrage the last boss in [Black Temple](https://wowpedia.fandom.com/wi
 He frequently casts an ability called Shear. Shear cannot miss. However, it can be dodged, blocked or parried. 
 
 #### Shear Cap
-`Dodge + Parry + Block (incl. Holy Shield) + (3 * 0.06) >= 101.8 %`
+`Dodge % + Parry % + Block % (incl. Holy Shield) + (3 * 0.6 %) >= 101.8 %`
 
 #### Thorough explanation
 What follows is an attempt at a factual and theoretical reasoning behind the required avoidance. When of facing a mob of equal level as yourself you would need 100 % avoidance. However, since Illidan is three levels higher than yourself he will lower the effectiveness of each avoidance stat by 0.6 %. Therefore you must factor in an additional 0.6 % to each avoidance stat. You have three ways of avoiding Shear because it cannot miss, you can only **dodge**, **parry** or **block** the attack.
