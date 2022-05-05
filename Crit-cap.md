@@ -2,7 +2,7 @@ Crit cap is the state when a mob cannot land any critical blows on you, unless s
 
 You need 5 % to be crit immune vs. a mob at equal level. For each level a mob has above you the crit cap is increased by 0.2 %. The percentage stays the same regardless of level, but the required rating per percentage increases with your level. Crit cap can be reached with either Defense, Resilience, or a mix of those two. Tankadin calculates this for you and shows the result in %.
 
-For raid bosses we need >= 5.6 % to be crit immune.
+For raid bosses we need 5.6 % to be crit immune.
 
 We do not refer to crit cap as defense cap because defense will always give avoidance, up to hard cap, even after crit cap.
 
