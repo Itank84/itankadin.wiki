@@ -1,1 +1,1 @@
-tesr
+[Crit cap](https://github.com/Itank84/tankadin/wiki/Crit-cap)
