@@ -1,5 +1,5 @@
 #### General
-Effective Hit Points is based on your damage reduction and health. The difference between EHP and HP is that EHP is an attemption to describe how much damage can be absorbed after all damage mitigation sources have been calculated. 
+Effective Hit Points is based on your damage reduction and health. The difference between EHP and HP is that EHP is an attemption to describe how much damage can be absorbed after all damage mitigating sources have been calculated. 
 
 #### Physical Effective Hit Points (PEHP)
 EHP is by its nature mainly accurate for physical damage reduction because physical mitigation consistently mitigates damage from each hit. EHP is affected by [damage reduction](https://github.com/Itank84/tankadin/wiki/Damage-Reduction) which is based on armor. Since EHP most occurs as a reflection of physical effective hit points we could call it Physical Effective Hit Points (PEHP), but we mostly just call it EHP.
