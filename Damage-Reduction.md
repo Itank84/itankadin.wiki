@@ -31,8 +31,7 @@ Cooldowns such as<br />
 [Pain Suppression](https://tbc.wowhead.com/spell=33206/pain-suppression) reduces damage taken by 40 % for 8 seconds.
 
 #### Caps
-Damage reduction from armor caps out at 75%, but the additional damage reduction is added after the cap. If you cap. For simplicity sake I’ll ignore the cap in this formula and then it will look like ```DR% = (Armor / (Armor + 16635) * 100) * (1.03 * 1.03 * 1.03 * 1.06)``` which again can be simplified to ```DR% = (Armor / (Armor + 16635)) * 115.829062```
+Damage reduction from armor caps out at 75%, but the additional damage reduction is added after the cap. If you cap. For simplicity sake I’ll ignore the cap in this formula and then it will look like ```1 - (1 - DR %) * (1 - 0.03) * (1 - 0.03) * (1 - 0.03) * (1 - 0.06)``` which again can be simplified to ```1 - (1 - DR %) * 0.85791262```
 
 #### EHP and DR Calculators
-You can calculate your [WotLK EHP and damage reduction](https://docs.google.com/spreadsheets/d/1w6Zlc6j4vbpgv8fldIM_47QPZk-sly2OeBVSj1Zgnhg/edit?usp=sharing) and [TBC EHP and damage reduction](https://docs.google.com/spreadsheets/d/1fZDkcdOfR4o0VfZdp5wZFPaKd8DtEE-gqJKyQQUmliU/edit?usp=sharing).
-
+You can calculate your TBC and WotLK [EHP and damage reduction](https://docs.google.com/spreadsheets/d/1w6Zlc6j4vbpgv8fldIM_47QPZk-sly2OeBVSj1Zgnhg/edit?usp=sharing) here.
