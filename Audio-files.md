@@ -5,4 +5,5 @@ The [Tankadin](https://wago.io/tankadin) weakaura has custom made audio files to
 * AI Engine is Neural TTS.
 * The voice is Salli, female.
 * Voice speed is set to 15 %.
+* Voice Volume is set to 15 db.
 * The default setting is used for everything else.
