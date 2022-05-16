@@ -11,6 +11,9 @@ Damage reduction TBC:<br />
 
 These equations calculates damage reduction from armor only. Damage reduction can also come from other sources like Shield Block Value, buffs, talents and self applied or external cooldowns.
 
+Tankadin shows you your total armor. If you want to calculate it manually or want to know how armor is being calculated by the game, Emrus has written this armor calculator:<br />
+`total armor = (gear_armor * ( 1+ toughness) * (1 + imp_loh) + agi * 2) * (1 + inspiration) + enchants + potions`
+
 #### Shield Block Value
 For most bosses SBV is reliable, because you can reliably block every boss. For some bosses that dual wields it's not reliable if your [Holy Shield](https://tbc.wowhead.com/spell=27179/holy-shield) stacks get depleted faster than your Holy Shield comes off cooldown. It is not reliable for bosses which stun either.
 
