@@ -20,13 +20,13 @@ For most bosses SBV is reliable, because you can reliably block every boss. For 
 #### Buffs
 Righteous Fury reduces your damage taken by 2 % for each talent point, with 3/3 talent points it reduces all damage taken by 6 %.<br />
 [Blessing of Sanctuary](https://wotlkdb.com/?spell=20911) reduces your damage taken by 3 % in WotLK.<br />
-[Divine Plea](https://wotlkdb.com/?spell=54428) if specced 2/2 in [Guarded by the Light](https://wotlkdb.com/?spell=53585) and Glyphed with [Glyph of Divine Plea](https://wotlkdb.com/?item=45745).<br />
+[Divine Plea](https://wotlkdb.com/?spell=54428) if specced [Guarded by the Light](https://wotlkdb.com/?spell=53585) for 100% uptime and Glyphed with [Glyph of Divine Plea](https://wotlkdb.com/?item=45745) which reduces all damage taken by 3 % while Divine Plea is active.<br />
 
 #### Talents
 [Improved Righteous Fury](https://tbc.wowhead.com/spell=20470/improved-righteous-fury), see above.
 
 [Shield of the Templar](https://wotlkdb.com/?spell=53711), added in WotLK, reduces your damage taken by 1 % for each talent point, with 3/3 talent points it reduces all damage taken by 3 %.<br />
-[Guarded by the Light](https://wotlkdb.com/?spell=53585), added in WotLK, reduces your damage taken by 1 % for each talent point, with 3/3 talent points it reduces all damage taken by 3 %.
+[Guarded by the Light](https://wotlkdb.com/?spell=53585), added in WotLK, reduces your spell damage taken by 3 % for each talent point, with 2/2 talent points it reduces spell damage taken by 6 %.
 
 #### Cooldowns
 Cooldowns such as<br />
