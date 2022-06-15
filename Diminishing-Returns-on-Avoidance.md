@@ -59,7 +59,7 @@ First, calculate the base parry chance from gear:
 Now add the diminished parry from gear to the parry when naked and parry from talents and the Paladin will end up with `5 % + 8.78 % + 5 % = 18.78 %` parry
 
 #### Miss
-We know that each point of defense skill increases your chance to be missed by 0.04%, and that defense is currently the only way to increase your chance to be missed. Suppose a Blood Elf Paladin has +255 defense rating on gear:
+We know that each point of defense skill increases your chance to be missed by 0.04%, and that defense is currently the only way to increase your chance to be missed. Suppose the same Paladin has +255 defense rating on gear:
 
 First, calculate the base miss chance from gear:
 1. Convert defense rating to defense skill: `255/4.9185 = 51.84` defense skill
