@@ -20,7 +20,7 @@ Other solid tools are
 * [Paladin Tank TBC Calc](https://docs.google.com/spreadsheets/d/1RJPU8YgL24KMVXz9OgDJOj-o3LObU0QamB4ynqupYR4/edit?usp=sharing) made by Emrus, part of the Light Club staff.
 * [Wowhead guide](https://tbc.wowhead.com/guides/paladin-tank-burning-crusade-classic) written by Walther, part of the Light Club staff.
 * [EHP & DR Sheet](https://docs.google.com/spreadsheets/d/1w6Zlc6j4vbpgv8fldIM_47QPZk-sly2OeBVSj1Zgnhg/edit?usp=sharing)
-* [Defense & Resilience Converter](https://docs.google.com/spreadsheets/d/1aXeahubHolL2mxa2zYqhwyj9zyGciiTi1j1vdnM2cOs/edit?usp=sharing).
+* [Defense & Resilience Converter](https://docs.google.com/spreadsheets/d/1aXeahubHolL2mxa2zYqhwyj9zyGciiTi1j1vdnM2cOs/edit?usp=sharing)
 * [Sacred Duty](https://sacreddutydotnet.wordpress.com/), a protection paladin blog written by Theck, Ana & Mel. *Active from 2011 to 2015.*
 
 You can read about the [history](https://github.com/Itank84/tankadin/wiki/Introduction) behind Tankadin, about the [author](https://github.com/Itank84/tankadin/wiki/Author) 
