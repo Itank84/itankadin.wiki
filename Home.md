@@ -12,7 +12,7 @@ Theorycrafting topics you can read about
 * [Diminishing Returns on Avoidance](https://github.com/Itank84/itankadin/wiki/Diminishing-Returns-on-Avoidance)
 
 Other documentation
-* [Audio files](https://github.com/Itank84/tankadin/wiki/Audio-files).
+* [Audio files](https://github.com/Itank84/tankadin/wiki/Audio-files)
 
 This Weakaura is an ingame tool for prot paladin in TBCC and Wrath Classic.<br />
 Other solid tools are
