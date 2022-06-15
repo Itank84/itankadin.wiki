@@ -5,7 +5,7 @@ This GitHub Wiki is created to show full transparency and the theorycrafting of 
 Theorycrafting topics you can read about 
 * [Crit cap](https://github.com/Itank84/tankadin/wiki/Crit-cap)
 * [Crush cap](https://github.com/Itank84/tankadin/wiki/Crush-cap)
-* [Shear cap](https://github.com/Itank84/tankadin/wiki/Shear).
+* [Shear cap](https://github.com/Itank84/tankadin/wiki/Shear)
 * [Damage reduction](https://github.com/Itank84/tankadin/wiki/Damage-Reduction)
 * [Effective Hit Points](https://github.com/Itank84/tankadin/wiki/Effective-Hit-Points)
 * [Spell Hit](https://github.com/Itank84/tankadin/wiki/Spell-hit)
