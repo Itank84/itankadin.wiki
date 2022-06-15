@@ -9,6 +9,7 @@ Theorycrafting topics you can read about
 * [Damage reduction](https://github.com/Itank84/tankadin/wiki/Damage-Reduction)
 * [Effective Hit Points](https://github.com/Itank84/tankadin/wiki/Effective-Hit-Points)
 * [Spell Hit](https://github.com/Itank84/tankadin/wiki/Spell-hit)
+* [Diminishing Returns on Avoidance](https://github.com/Itank84/itankadin/wiki/Diminishing-Returns-on-Avoidance)
 
 Other documentation
 * [Audio files](https://github.com/Itank84/tankadin/wiki/Audio-files).
