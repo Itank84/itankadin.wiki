@@ -85,6 +85,20 @@ https://docs.google.com/spreadsheets/d/1N47_f18sveZe8NOY4_HlHvIGBEW2zYx9k7Wp-Nk_
 * Don't bother with parry rating (unless the item itself is better than what you have already).
 * Do not gem for parry, ever.
 
+#### Dodge Graph
+A graphical representation of how dodge diminishes 
+
+![](https://i.gyazo.com/7f5fd217a6ce42fe19420b6234038e06.png)¨
+
+Undiminished dodge or raw dodge is the dodge observed in step 6.
+
+#### Parry Graph
+A graphical representation of how parry diminishes 
+
+![](https://i.gyazo.com/7919d2e1dd7660f8339deb8cac50f612.png)
+
+Undiminished parry or raw parry is the parry observed in step 5.
+
 #### Sources:
 [EJ - The Protection Paladin Field Manual (WoW-3.0/WotLK)](https://web.archive.org/web/20090507212337/http://elitistjerks.com/f76/t37172-protection_paladin_field_manual_wow_3_0_wotlk/)<br />
 [Tankspot - Diminishing Returns Avoidance](https://web.archive.org/web/20090416205150/http://www.tankspot.com/forums/f63/40003-diminishing-returns-avoidance.html)<br />
