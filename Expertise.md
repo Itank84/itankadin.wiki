@@ -1,4 +1,4 @@
-For a thorough walk through of Expertise please visit [Wowwiki](https://wowwiki-archive.fandom.com/wiki/Expertise).<br />
+For a thorough walk through of Expertise please visit [Wowwiki](https://wowwiki-archive.fandom.com/wiki/Expertise?oldid=2314304).<br />
 
 #### Expertise table.
 |Rating|Skill|Reduction|Description|
